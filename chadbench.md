@@ -1,18 +1,19 @@
 # Data structure
 The data of the lidar sensor and the camera images are saved to a defined file structure in the folder chadbench/sampledata/raw. The file structure is the following:
-raw
-'- 00000000
->'- cam_00000000
->>'- 00000000
->>>'- // 1st Camera image + meta data<br>
 
->>'- 00000001
->>>'- // 2nd Camera image + meta data<br>
+raw
+>'- 00000000
+>>'- cam_00000000
+>>>'- 00000000
+>>>>'- // 1st Camera image + meta data<br>
+
+>>>'- 00000001
+>>>>'- // 2nd Camera image + meta data<br>
     ...
 
->'- lidar_00000000
->>'- 00000000
->>>'- // 1st Lidar data data + meta data<br>
+>>'- lidar_00000000
+>>>'- 00000000
+>>>>'- // 1st Lidar data data + meta data<br>
 
 >>'- 00000001
 >>>'- // 2nd lidar data + meta data
