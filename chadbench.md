@@ -1,3 +1,6 @@
+# General
+The chadbench submodule is responsible for saving the data that is needed to colorize and show a point cloud.
+
 # Data structure
 The data of the lidar sensor and the camera images are saved to a defined file structure in the folder chadbench/sampledata/raw. The file structure is the following:
 
