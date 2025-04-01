@@ -13,5 +13,14 @@ Another issue is that the point cloud contains colors that are not present in th
 
 The last issue that needs to be worked on, is that in the script project_colored_pc.py (in hyperspace), when adding another point cloud to the total point cloud, the rotation uses a wrong centering point.
 
+The following image show how the point cloud might look like after calibration:
+
+![PC_afterCalibration](https://github.com/user-attachments/assets/7a5c5298-d554-4e29-9ae0-f6416f5a845d)
+
+And after coloring in a point cloud from live data:
+
+![PC_afterColoration](https://github.com/user-attachments/assets/18f54673-7972-4ee4-bb1b-f7cc4126cfad)
+
 
 A continuation of the project is possible e.g. by adding more cameras to cover more space of the real world in the point cloud at once. For that, the files that need to be worked on are start-sync-saver.sh, synchronized_data_node.py, calibration.py, project_colored_pc.py. A second camera can be added in the files similarly to the existing camera.
+
